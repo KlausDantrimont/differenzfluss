@@ -8,10 +8,6 @@
 
 ---
 
-Zen: Gehe aus der Wertung!
-
----
-
 
 # Meine Arbeit ist Neugier
 
