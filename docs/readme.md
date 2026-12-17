@@ -8,7 +8,7 @@ Entstanden ist das Ganze aus Neugier auf Spielmechanik, künstliche Intelligenz 
 
 Jetzt darf gespielt werden. Kostenlos, direkt im Browser, ohne Anmeldung.
 
-🎮 https://klausdantrimont.github.io/differenzfluss/hexwars/
+[hexwars](https://klausdantrimont.github.io/differenzfluss/hexwars/)
 
 Feedback, Kritik und Erfolgsmeldungen sind willkommen. Besonders interessiert mich natürlich, ob jemand die KI für zu schlau hält. ;-)
 
